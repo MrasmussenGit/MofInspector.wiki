@@ -13,6 +13,7 @@ MofInspector is a lightweight WPF desktop tool ( .NET 8, Windows ) that:
 ## Quick Start
 
 1. **Download/Build** the app (see *Getting Started*).
+* * Optionally, the x64 executable is available in the release section of the project.
 2. Launch **MofInspector** → choose **Inspect MOF** or **Compare**.
 3. For **Inspect**:
    - Open a `.mof` file → browse the *Rules* tree → select a rule to see details and contributing instances.
